@@ -1,0 +1,3 @@
+# Welcome {.unnumbered}
+
+These are my study notes on data wrangling with Python. The structure follows [R for Data Science (2e)](https://r4ds.hadley.nz/).

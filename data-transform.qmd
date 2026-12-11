@@ -1,0 +1,64 @@
+# Data transformation {#sec-data-transform}
+
+## Introduction
+
+### Prerequisites
+
+```{python}
+#| label: setup
+import pandas as pd
+from nycflights13 import flights
+```
+
+### nycflights13
+
+### pandas basics
+
+## Rows
+
+### `query()`
+
+::: {.callout-note .callout-r-compare}
+## In R
+`flights |> filter(month == 1, day == 1)`
+:::
+
+### Common mistakes
+
+### `sort_values()`
+
+### `drop_duplicates()`
+
+### Exercises
+
+## Columns
+
+### `assign()`
+
+### Selecting columns
+
+### `rename()`
+
+### Reordering columns
+
+### Exercises
+
+## The pipe: method chaining
+
+## Groups
+
+### `groupby()`
+
+### `agg()`
+
+### `nlargest()` and friends
+
+### Grouping by multiple variables
+
+### Ungrouping
+
+### Exercises
+
+## Case study: aggregates and sample size
+
+## Summary

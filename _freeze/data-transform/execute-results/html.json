@@ -1,0 +1,12 @@
+{
+  "hash": "00fcf5637eb3042fbba0060f7c246b1a",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "# Data transformation {#sec-data-transform}\n\n## Introduction\n\n### Prerequisites\n\n::: {#setup .cell execution_count=1}\n``` {.python .cell-code}\nimport pandas as pd\nfrom nycflights13 import flights\n```\n:::\n\n\n### nycflights13\n\n### pandas basics\n\n## Rows\n\n### `query()`\n\n::: {.callout-note .callout-r-compare}\n## In R\n`flights |> filter(month == 1, day == 1)`\n:::\n\n### Common mistakes\n\n### `sort_values()`\n\n### `drop_duplicates()`\n\n### Exercises\n\n## Columns\n\n### `assign()`\n\n### Selecting columns\n\n### `rename()`\n\n### Reordering columns\n\n### Exercises\n\n## The pipe: method chaining\n\n## Groups\n\n### `groupby()`\n\n### `agg()`\n\n### `nlargest()` and friends\n\n### Grouping by multiple variables\n\n### Ungrouping\n\n### Exercises\n\n## Case study: aggregates and sample size\n\n## Summary\n\n",
+    "supporting": [
+      "data-transform_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

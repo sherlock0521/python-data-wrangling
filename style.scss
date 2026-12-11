@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+
+$primary: #2b5b84 !default;
+$font-size-root: 18px !default;
+$font-family-sans-serif: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif !default;
+
+/*-- scss:rules --*/
+
+.sidebar-title { color: #2b5b84; }
+
+div.sidebar-item-container .active { font-weight: bold; }
+
+.sidebar nav[role=doc-toc] ul>li>a.active,
+.sidebar nav[role=doc-toc] ul>li>ul>li>a.active { font-weight: bold; }
+
+#title-block-header.quarto-title-block.default .quarto-title h1.title { margin-bottom: 0.5rem; }
+
+h2 { margin-top: 2rem; margin-bottom: 1rem; font-size: 1.4rem; font-weight: 600; }
+h3 { margin-top: 1.5em; font-size: 1.2rem; font-weight: 500; }
+h4 { margin-top: 1.5em; font-size: 1.1rem; }
+
+.quarto-section-identifier { color: #6C6C6C; font-weight: normal; }
+
+code { color: #373a3c; }
+
+pre { background-color: #f6f6f6; }
+
+/* R comparison callout */
+.callout-note.callout-r-compare { border-left-color: #276DC3; }

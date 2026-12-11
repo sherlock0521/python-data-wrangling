@@ -1,0 +1,37 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Python for Data Wrangling"
+  author: "Sherlock"
+  reader-mode: true
+  page-footer:
+    left: |
+      Python for Data Wrangling: study notes by Sherlock.
+    right: |
+      This book was built with <a href="https://quarto.org/">Quarto</a>.
+  site-url: https://sherlock0521.github.io/python-data-wrangling/
+  repo-url: https://github.com/sherlock0521/python-data-wrangling/
+  repo-branch: main
+  repo-actions: [edit, issue]
+  chapters:
+    - index.qmd
+
+    - part: whole-game.qmd
+      chapters:
+        - data-transform.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - style.scss
+    code-link: true
+    code-copy: true
+    callout-appearance: simple
+
+execute:
+  freeze: auto
+
+editor: source
