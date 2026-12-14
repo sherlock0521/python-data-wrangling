@@ -1,3 +1,16 @@
 # Welcome {.unnumbered}
 
-These are my study notes on data wrangling with Python. The structure follows [R for Data Science (2e)](https://r4ds.hadley.nz/).
+This is the website for **Python for Data Wrangling**, my study notes on preparing data for analysis with Python.
+You'll learn how to get your data into Python, reshape it into a useful structure, and transform it with pandas.
+
+The structure of these notes follows [*R for Data Science (2e)*](https://r4ds.hadley.nz/).
+If you already know R, you'll see how the tidyverse code you know maps onto pandas.
+If you don't, no problem: every example is explained in Python.
+
+These notes are a work in progress.
+I add new chapters as I learn, so some sections may still be empty.
+
+This website is free, licensed under the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) License.
+Figures taken from R4DS remain under their original [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/us/) License.
+
+If you find a mistake or have a suggestion, please [open an issue on GitHub](https://github.com/sherlock0521/python-data-wrangling/issues).

@@ -17,6 +17,7 @@ book:
   repo-actions: [edit, issue]
   chapters:
     - index.qmd
+    - preface.qmd
 
     - part: whole-game.qmd
       chapters:

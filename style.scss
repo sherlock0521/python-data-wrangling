@@ -27,3 +27,13 @@ pre { background-color: #f6f6f6; }
 
 /* R comparison callout */
 .callout-note.callout-r-compare { border-left-color: #276DC3; }
+
+/* Epigraph */
+.epigraph {
+  margin: 1.5rem 0 2.5rem auto;
+  max-width: 60%;
+  text-align: right;
+  font-size: 1.1rem;
+  color: #555;
+}
+.epigraph p { margin-bottom: 0.3rem; }

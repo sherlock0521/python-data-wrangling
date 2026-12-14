@@ -1,0 +1,27 @@
+# Preface {.unnumbered}
+
+::: {.epigraph}
+*Now is better than never.*
+
+--- Tim Peters, *The Zen of Python*
+:::
+
+When I was in college, Python seemed intimidating to me, even before I had written a single line of it.
+So I never learned it, even though I was interested in data analysis and knew that I would need Python to land a data analysis job.
+At school, I always used R, and the datasets I worked with were clean and neatly stored in Excel files.
+It wasn't until my master's program that I learned how messy real-world data usually is.
+
+In my second year, my professor asked me to be a teaching assistant for his econometrics course in the part-time master's program, where most students worked full-time.
+Every weekend, I taught them how to use R, and I chose [*R for Data Science (2e)*](https://r4ds.hadley.nz/) as our textbook.
+Teaching from it pushed me to understand R much more deeply.
+
+Whenever I searched for data analysis jobs on 104, Taiwan's largest job site, Python was almost always listed as a minimum requirement.
+So after my thesis defense, I put a lot of effort into learning Python, but it didn't go well.
+Then I thought back to how I had learned R by teaching it, and I realized what I was missing: structure.
+That is why I started writing these notes, to help myself understand how Python is used in data analysis.
+Just like R4DS, these notes do not cover modeling.
+Instead, they focus on everything that comes before it: getting data into Python and shaping it into a form that is ready for analysis.
+
+You don't need any programming background to read these notes.
+I studied business administration in college and economics in my master's program, not computer science, and I still found my way through code.
+All you need is an interest in data.
